@@ -1441,10 +1441,10 @@ body.has-modal {
 
 /* ---------- 19 responsive ---------- */
 
-/* The bar holds one line only while the four groups fit inside the shell; on
- * anything narrower the nav takes its own row, so the giving button is never
- * left alone under the brand. */
-@media (max-width: 1180px) {
+/* The bar holds one line only while the four groups fit inside the shell.
+ * That stops at about 1190px; below here the nav takes its own row, so the
+ * giving button is never left alone under the brand. */
+@media (max-width: 1200px) {
   :root {
     /* the bar wraps to two rows here and measures ~130px */
     --anchor-offset: 140px;
