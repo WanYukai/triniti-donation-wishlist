@@ -152,7 +152,7 @@
 
     "section.lendHand": "Hulurkan Bantuan",
 
-    "donatePage.title": "Cara untuk menderma",
+    "donatePage.title": "Cara untuk menyalurkan sumbangan",
 
     "give.qrTitle": "QR e-dompet",
     "give.bankTitle": "Pemindahan Wang Melalui Bank",
@@ -198,8 +198,8 @@
     "receipt.noTitle": "Tiada apa untuk dihantar",
     "receipt.noBody":
       "Resit hanya diperlukan selepas anda membuat bayaran. Jika anda ingin " +
-      "membantu, dua cara memberi ada di halaman derma; perkara lain boleh " +
-      "dirujuk di halaman hubungi.",
+      "membantu, dua cara memberi ada di halaman Salurkan Sumbangan; perkara " +
+      "lain boleh dirujuk di halaman hubungi.",
     "receipt.back": "Kembali ke soalan",
 
     "footer.lastUpdated": "Kemas kini terakhir",
