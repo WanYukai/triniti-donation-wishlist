@@ -194,7 +194,15 @@ window.TRINITI_CONFIG = {
     trust: {
       title: {
         en: "Your gift is in good hands",
-        ms: "Sumbangan anda berada di tangan yang amanah"
+        ms: "Sumbangan Anda Diuruskan dengan Amanah"
+      },
+      intro: {
+        en:
+          "Every donation given to Rumah Kanak-Kanak Triniti is handled with " +
+          "responsibility and transparency.",
+        ms:
+          "Setiap sumbangan yang diberikan kepada Rumah Kanak-Kanak Triniti " +
+          "diuruskan dengan penuh tanggungjawab dan ketelusan."
       },
       points: {
         en: [
@@ -205,11 +213,11 @@ window.TRINITI_CONFIG = {
           "Accounts audited every year by our audit committee"
         ],
         ms: [
-          "Berdaftar dengan Pendaftar Pertubuhan (PPM-001-10-27071999)",
-          "Berdaftar dengan Jabatan Kebajikan Masyarakat Negeri Selangor",
-          "Berdaftar dengan Lembaga Hasil Dalam Negeri (LHDN) untuk pengecualian cukai",
-          "Ditadbir oleh jawatankuasa profesional yang menjaga kebajikan rumah ini",
-          "Akaun diaudit setiap tahun oleh jawatankuasa audit kami"
+          "Berdaftar dengan Pendaftar Pertubuhan (PPM-001-10-27071999).",
+          "Berdaftar dengan Jabatan Kebajikan Masyarakat Negeri Selangor.",
+          "Berdaftar dengan Lembaga Hasil Dalam Negeri (LHDN) bagi tujuan pengecualian cukai.",
+          "Ditadbir oleh jawatankuasa profesional yang bertanggungjawab menjaga kebajikan rumah ini.",
+          "Akaun kewangan diaudit setiap tahun bagi memastikan pengurusan kewangan yang telus."
         ]
       },
       closing: {
@@ -217,9 +225,11 @@ window.TRINITI_CONFIG = {
           "Thank you for caring for our children. Whether you give, volunteer, or " +
           "simply share our story, you are part of our family.",
         ms:
-          "Terima kasih kerana mengambil berat tentang anak-anak kami. Sama ada " +
-          "anda menderma, menjadi sukarelawan, atau sekadar berkongsi kisah " +
-          "kami, anda adalah sebahagian daripada keluarga kami."
+          "Terima kasih kerana sudi mengambil berat tentang anak-anak di Rumah " +
+          "Kanak-Kanak Triniti. Sama ada melalui sumbangan, khidmat sukarelawan " +
+          "atau perkongsian kisah kami, setiap sokongan anda amat bermakna. Anda " +
+          "bukan sekadar membantu, malah turut menjadi sebahagian daripada " +
+          "keluarga kami."
       }
     },
 

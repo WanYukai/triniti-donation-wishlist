@@ -939,6 +939,15 @@ button {
   color: var(--orange-700);
 }
 
+/* One sentence between the heading and the list, saying in plain words what
+ * the five lines below prove. It reads at body size, not as a second heading. */
+.trust__intro {
+  margin-top: 0.55rem;
+  max-width: 60ch;
+  color: var(--ink-700);
+  font-size: var(--fs-sm);
+}
+
 .trust__points {
   display: grid;
   gap: 0.6rem;
