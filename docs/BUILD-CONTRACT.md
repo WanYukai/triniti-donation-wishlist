@@ -159,7 +159,7 @@ The file assigns one global object that every script reads. Keys:
                       qrImage, qrCaption, ewalletName,
                       bankName, accountName, accountNumber, swift, donateHref },
             cards[3],         // icon, title, body, href, modal ("contact.html"/true, "contact.html"/true, "donate.html"/false)
-            trust{ title, points[], closing },
+            trust{ title, intro, points[], closing },
             about{ title, body, careTitle, care[], closing, closing2, storyLabel, storyHref,
                    founded, residents, registration, image, imageAlt },
             story{ lead, beganTitle, began[], beganImage, beganAlt,

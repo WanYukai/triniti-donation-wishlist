@@ -943,7 +943,6 @@ button {
  * the five lines below prove. It reads at body size, not as a second heading. */
 .trust__intro {
   margin-top: 0.55rem;
-  max-width: 60ch;
   color: var(--ink-700);
   font-size: var(--fs-sm);
 }
