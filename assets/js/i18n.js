@@ -131,8 +131,8 @@
 
     "nav.story": "Kisah kami",
     "nav.contact": "Hubungi",
-    "nav.donate": "Derma",
-    "nav.receipt": "Resit",
+    "nav.donate": "Salurkan Sumbangan",
+    "nav.receipt": "Rekod Sumbangan",
     "nav.label": "Utama",
 
     "about.title": "Mengenai Kami",

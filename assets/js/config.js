@@ -136,7 +136,7 @@ window.TRINITI_CONFIG = {
           "sayang, perhatian dan sebuah keluarga yang dapat memberikan mereka " +
           "kehidupan yang lebih baik."
       },
-      ctaLabel: { en: "Donate", ms: "Derma" },
+      ctaLabel: { en: "Donate", ms: "Salurkan Sumbangan" },
       ctaHref: "donate.html",
       cta2Label: {
         en: "Message us on WhatsApp",
@@ -272,7 +272,7 @@ window.TRINITI_CONFIG = {
       },
       {
         icon: "assets/img/icon-give.svg",
-        title: { en: "Donate", ms: "Derma" },
+        title: { en: "Donate", ms: "Salurkan Sumbangan" },
         body: {
           en: "Scan the QR or transfer to the home's bank account. No form to fill in.",
           ms: "Imbas QR atau pindahkan ke akaun bank rumah ini. Tiada borang untuk diisi."
@@ -507,7 +507,7 @@ window.TRINITI_CONFIG = {
       col1Links: [
         { label: { en: "Our story", ms: "Kisah Kami" }, href: "story.html" },
         { label: { en: "How to give", ms: "Kaedah Sumbangan" }, href: "donate.html" },
-        { label: { en: "Send a receipt", ms: "Muat Naik Resit" }, href: "receipt.html" },
+        { label: { en: "Send a receipt", ms: "Muat Naik Rekod Sumbangan" }, href: "receipt.html" },
         { label: { en: "Contact", ms: "Hubungi Kami" }, href: "contact.html" }
       ],
       col2Title: { en: "Give", ms: "Sumbangan" },

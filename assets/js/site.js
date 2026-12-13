@@ -759,9 +759,11 @@
 
   /* ---------- header ---------- */
 
+  /* Giving has no item of its own here: the orange button at the far right is
+   * that link, with the same words. Repeating it would say "Salurkan
+   * Sumbangan" twice in one row and push the bar onto two lines. */
   var NAV = [
     { href: "story.html", key: "nav.story", page: "story" },
-    { href: "donate.html", key: "nav.donate", page: "donate" },
     { href: "receipt.html", key: "nav.receipt", page: "receipt" },
     { href: "contact.html", key: "nav.contact", page: "contact" }
   ];
