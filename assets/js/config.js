@@ -271,11 +271,13 @@ window.TRINITI_CONFIG = {
         modal: true
       },
       {
-        icon: "assets/img/icon-give.svg",
+        icon: "assets/img/icon-give.svg", 
         title: { en: "Donate", ms: "Salurkan Sumbangan" },
         body: {
           en: "Scan the QR or transfer to the home's bank account. No form to fill in.",
-          ms: "Imbas QR atau pindahkan ke akaun bank rumah ini. Tiada borang untuk diisi."
+          ms: "Salurkan sumbangan kewangan dengan mengimbas kod QR atau membuat " + 
+              "pemindahan wang terus ke akaun bank Rumah Kanak-Kanak Triniti. Anda " + 
+              "tidak perlu mengisi sebarang borang untuk membuat sumbangan. "
         },
         href: "donate.html",
         modal: false

@@ -4,7 +4,7 @@ A small static website for **Rumah Kanak-Kanak Triniti**, a children's home in P
 
 It is built for two kinds of people. Donors get a fast, honest page that still works on an old phone with a weak connection. The people who look after the home get a site they never type into: every word on it comes from one configuration file, and nothing on the site is entered through the site itself — not even a receipt file, which goes to the home's own e-mail because this site has nowhere to keep it.
 
-**Live site:** https://blacikal.github.io/triniti-donation-wishlist/ — published from branch `main` by GitHub Pages. The address follows the repository name, so rename the repository only if you also update this line.
+**Live site:** https://wanyukai.github.io/triniti-donation-wishlist/ — published from branch `main` by GitHub Pages. The address follows the account and repository name, so rename either only if you also update this line.
 
 ---
 
