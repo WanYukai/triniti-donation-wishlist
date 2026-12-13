@@ -39,20 +39,20 @@
     "site.tagline": "A children's home in Petaling Jaya",
 
     "nav.story": "Our story",
-    "nav.contact": "Contact",
+    "nav.contact": "Contact us",
     "nav.donate": "Donate",
-    "nav.receipt": "Receipt",
+    "nav.receipt": "Donation record",
     "nav.label": "Main",
 
     "about.title": "About us",
-    "about.story": "Read our story",
+    "about.story": "Get to know our story",
     "about.founded": "Founded",
     "about.serves": "In our care",
     "about.registered": "Registered",
 
     "storyPage.title": "Our story",
 
-    "placeholder.todo": "To be filled in",
+    "placeholder.todo": "To be updated later",
     "placeholder.image": "Image",
     "placeholder.size": "Suggested size {size}",
 
@@ -61,28 +61,30 @@
 
     "section.lendHand": "Lend a Hand",
 
-    "donatePage.title": "Ways to donate",
+    "donatePage.title": "Ways to give",
 
     "give.qrTitle": "E-wallet QR",
     "give.bankTitle": "Bank transfer",
-    "give.bank": "Bank",
-    "give.accountName": "Account name",
+    "give.bank": "Bank name",
+    "give.accountName": "Account holder name",
     "give.accountNo": "Account number",
     "give.swift": "SWIFT",
     "give.copy": "Copy account number",
     "give.copied": "Copied",
-    "give.bankHint": "Transfer from your own bank app and keep the receipt.",
+    "give.bankHint":
+      "Make the transfer through your banking or online banking app, and keep " +
+      "the proof of payment for verification.",
 
     "whatsapp.cta": "WhatsApp us",
     "whatsapp.missing": "WhatsApp number not added yet",
 
-    /* The note that opens when a visitor clicks Sponsor A Child or Gift Of
-     * Love. Those two cannot be done on this website, so the note says so and
+    /* The note that opens when a visitor clicks Sponsor A Child or Essential
+     * Goods. Those two cannot be done on this website, so the note says so and
      * hands the visitor over to the contact page. */
-    "modal.giftTitle": "Sponsorship and gifts are arranged by message",
+    "modal.giftTitle": "Sponsorship and gifts in kind are arranged by message",
     "modal.giftBody":
       "If you would like to give the children a gift, or sponsor a child " +
-      "through their schooling, please contact us directly.",
+      "through to the end of their schooling, please contact us directly.",
     "modal.goto": "Go to the contact page",
     "modal.close": "Close",
 
@@ -109,11 +111,11 @@
     "receipt.yesBody":
       "Attach the screenshot or the PDF from your bank or e-wallet app. " +
       "Nothing is uploaded to this page: the message goes straight to the home.",
-    "receipt.noTitle": "Nothing to send, then",
+    "receipt.noTitle": "Nothing to send",
     "receipt.noBody":
       "A receipt is only needed after you have paid. If you would like to help, " +
-      "the two ways to give are on the donate page; anything else can go to the " +
-      "contact page.",
+      "the two ways to give are on the donation page; anything else can go to " +
+      "the contact page.",
     "receipt.back": "Back to the question",
 
     "footer.lastUpdated": "Last updated",
