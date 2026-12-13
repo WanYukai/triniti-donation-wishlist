@@ -398,7 +398,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--s-2) var(--s-2);
+  gap: var(--s-2) var(--s-1);
   min-height: var(--header-h);
   padding-block: var(--s-2);
 }
@@ -461,10 +461,10 @@ button {
 
 .site-nav__link {
   display: inline-block;
-  padding: 0.45rem 0.5rem;
+  padding: 0.45rem 0.4rem;
   border-radius: var(--r-pill);
   color: var(--ink-700);
-  font-size: var(--fs-sm);
+  font-size: 0.875rem;
   font-weight: 600;
 }
 
@@ -488,7 +488,7 @@ button {
 }
 
 .lang__btn {
-  padding: 0.3rem 0.5rem;
+  padding: 0.3rem 0.4rem;
   background: transparent;
   border: 0;
   border-radius: var(--r-pill);
@@ -515,7 +515,7 @@ button {
 .site-header__donate {
   order: 4;
   min-height: 40px;
-  padding: 0.5rem 0.9rem;
+  padding: 0.5rem 0.8rem;
   font-size: 0.72rem;
   letter-spacing: 0.01em;
   text-transform: uppercase;
@@ -1441,14 +1441,13 @@ body.has-modal {
 
 /* ---------- 19 responsive ---------- */
 
-@media (max-width: 1024px) {
+/* The bar holds one line only while the four groups fit inside the shell; on
+ * anything narrower the nav takes its own row, so the giving button is never
+ * left alone under the brand. */
+@media (max-width: 1180px) {
   :root {
-    /* the bar wraps to two rows here and measures ~131px */
+    /* the bar wraps to two rows here and measures ~130px */
     --anchor-offset: 140px;
-  }
-
-  .footer__cols {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .site-nav {
@@ -1457,6 +1456,17 @@ body.has-modal {
     margin-left: 0;
     padding-top: var(--s-1);
     border-top: 1px solid var(--line);
+  }
+
+  /* the nav no longer pushes the controls right, so the switch does it */
+  .lang {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer__cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1540,6 +1550,10 @@ body.has-modal {
 
   .site-nav {
     order: 4;
+  }
+
+  .lang {
+    margin-left: 0;
   }
 
   /* On a phone the giving button sits on its own line: the two language names

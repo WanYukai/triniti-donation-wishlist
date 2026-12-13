@@ -130,7 +130,7 @@
     "site.tagline": "Sebuah rumah kebajikan kanak-kanak di Petaling Jaya",
 
     "nav.story": "Kisah kami",
-    "nav.contact": "Hubungi",
+    "nav.contact": "Hubungi Kami",
     "nav.donate": "Salurkan Sumbangan",
     "nav.receipt": "Rekod Sumbangan",
     "nav.label": "Utama",
@@ -171,7 +171,7 @@
     "modal.giftBody":
       "Jika anda ingin memberikan hadiah kepada anak-anak, atau menaja " +
       "seorang anak sehingga tamat persekolahan, sila hubungi kami terus.",
-    "modal.goto": "Pergi ke halaman hubungi",
+    "modal.goto": "Pergi ke halaman Hubungi Kami",
     "modal.close": "Tutup",
 
     "contactPage.title": "Hubungi kami",
@@ -199,7 +199,7 @@
     "receipt.noBody":
       "Resit hanya diperlukan selepas anda membuat bayaran. Jika anda ingin " +
       "membantu, dua cara memberi ada di halaman Salurkan Sumbangan; perkara " +
-      "lain boleh dirujuk di halaman hubungi.",
+      "lain boleh dirujuk di halaman Hubungi Kami.",
     "receipt.back": "Kembali ke soalan",
 
     "footer.lastUpdated": "Kemas kini terakhir",
