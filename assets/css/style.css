@@ -886,6 +886,12 @@ button {
   color: var(--ink-700);
 }
 
+/* Both story sections are two paragraphs; without this they read as one
+ * block, because the viewer has no other cue for the break. */
+.split__body + .split__body {
+  margin-top: 0.85em;
+}
+
 /* The closing paragraph follows the care list, so it needs its own breathing
  * room; without it the list and the last sentence run together. */
 .care-list + .split__body {

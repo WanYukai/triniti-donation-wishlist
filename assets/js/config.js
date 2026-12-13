@@ -409,15 +409,15 @@ window.TRINITI_CONFIG = {
           "a proper education."
         ],
         ms: [
-          "Pada tahun 1999, dengan dua kanak-kanak berusia lapan dan sembilan " +
-          "tahun, kami membuka pintu di Taman Kanagapuram. Mereka memerlukan " +
-          "permulaan yang baharu dan tempat untuk dimiliki, dan itulah yang kami " +
-          "berikan kepada mereka.",
-          "Sepanjang tahun-tahun berlalu, rumah kami telah berpindah dan " +
-          "keluarga kami telah bertambah, tetapi visi kami tetap sama: untuk " +
-          "hidup seperti sebuah keluarga, di mana kanak-kanak dari latar " +
-          "belakang yang sukar disambut ke dalam rumah yang penyayang dan stabil " +
-          "serta diberikan pendidikan yang sewajarnya."
+          "Pada tahun 1999, kami membuka pintu kediaman di Taman Kanagapuram " +
+          "kepada dua orang kanak-kanak berusia lapan dan sembilan tahun yang " +
+          "memerlukan tempat perlindungan serta peluang untuk memulakan " +
+          "kehidupan baharu.",
+          "Seiring dengan peredaran masa, keluarga kami semakin berkembang, " +
+          "namun matlamat tetap sama, iaitu menyediakan sebuah rumah yang penuh " +
+          "kasih sayang, selamat dan stabil kepada kanak-kanak daripada latar " +
+          "belakang yang mencabar, di samping memastikan mereka mendapat " +
+          "pendidikan yang sewajarnya demi masa depan yang lebih cerah."
         ]
       },
       beganImage: "assets/img/story-began.jpg",
@@ -438,15 +438,14 @@ window.TRINITI_CONFIG = {
           "experiences beyond the home."
         ],
         ms: [
-          "Hari-hari kami biasa sahaja, dan itulah yang terbaik: sekolah, kerja " +
-          "rumah, makan bersama, dan kerja-kerja rumah. Sukarelawan datang " +
-          "membantu kelas tuisyen tiga kali seminggu. Dua daripada belia kami " +
-          "sedang menjalani latihan dalam bidang vokasional, seorang dalam seni " +
-          "kulinari dan seorang dalam pengajian elektrik.",
-          "Pada hujung minggu kami menyambut universiti, kolej dan syarikat " +
-          "untuk program luar tentang menjaga alam sekitar, menjadi warganegara " +
-          "yang baik, dan pertumbuhan iman. Lawatan ini memberi anak-anak " +
-          "persahabatan dan pengalaman di luar rumah."
+          "Kehidupan harian kami diisi dengan aktiviti seperti persekolahan, " +
+          "belajar, makan bersama dan tugasan rumah. Sukarelawan turut membantu " +
+          "kelas tuisyen tiga kali seminggu, manakala dua penghuni mengikuti " +
+          "latihan vokasional dalam bidang kulinari dan elektrik.",
+          "Pada hujung minggu, pelbagai universiti, kolej dan syarikat " +
+          "mengadakan program berkaitan alam sekitar, tanggungjawab sosial dan " +
+          "pembangunan kerohanian bagi memberikan anak-anak pengalaman serta " +
+          "pengetahuan baharu."
         ]
       },
       lifeImage: "assets/img/story-life.jpg",
