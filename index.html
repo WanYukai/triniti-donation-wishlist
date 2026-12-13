@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumah Kanak-Kanak Triniti &middot; A children's home in Petaling Jaya</title>
+<meta name="description" content="Trinity Childrens Home, Petaling Jaya. A children's home since 1999, caring for 20 children. Donate by e-wallet QR or bank transfer, or message us on WhatsApp.">
+<meta name="theme-color" content="#fffaf4">
+<link rel="icon" href="favicon-32.png?v=5" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-16.png?v=5" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=5">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main" data-i18n="a11y.skip"></a>
+
+<div id="site-header"></div>
+
+<main id="main">
+
+  <!-- The picture is the home's own; the words are a draft from its profile
+       sheet. Both are replaced by filling in content.hero in config.js. -->
+  <section class="hero">
+    <div class="shell hero__inner">
+      <div class="hero__media">
+        <div class="hero-carousel" id="hero-slides"
+             data-cfg-slides="content.hero.images" data-ph-size="1200x540"></div>
+      </div>
+      <div class="hero__content">
+        <h1 class="hero__title" data-cfg="content.hero.title"></h1>
+        <p class="hero__subtitle" data-cfg="content.hero.subtitle"></p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" id="hero-cta" href="donate.html"
+             data-cfg="content.hero.ctaLabel" data-cfg-href="content.hero.ctaHref"></a>
+          <a class="btn btn--ghost" href="#whatsapp"
+             data-cfg="content.hero.cta2Label" data-cfg-href="content.hero.cta2Href"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Giving comes before anything else on the page: a donor should not have
+       to scroll past a story to find the account number. Two ways to give,
+       nothing to fill in. -->
+  <section class="give" id="donate">
+    <div class="shell give__inner">
+      <div class="section-head">
+        <h2 class="section-head__title" data-cfg="content.donation.title"></h2>
+        <p class="section-head__lead" data-cfg="content.donation.intro"></p>
+      </div>
+
+      <div class="give__grid">
+        <div class="give-card">
+          <h3 class="give-card__title" data-i18n="give.qrTitle"></h3>
+          <div class="give-card__qr">
+            <div class="ph ph--image qr-slot" data-cfg-img="content.donation.qrImage"
+                 data-ph-size="900x900"></div>
+          </div>
+          <p class="give-card__note" data-cfg="content.donation.qrCaption"></p>
+          <p class="give-card__name" data-cfg="content.donation.ewalletName"></p>
+        </div>
+
+        <div class="give-card">
+          <h3 class="give-card__title" data-i18n="give.bankTitle"></h3>
+          <dl class="bank-table">
+            <div class="bank-row">
+              <dt class="bank-label" data-i18n="give.bank"></dt>
+              <dd class="bank-value" data-cfg="content.donation.bankName"></dd>
+            </div>
+            <div class="bank-row">
+              <dt class="bank-label" data-i18n="give.accountName"></dt>
+              <dd class="bank-value" data-cfg="content.donation.accountName"></dd>
+            </div>
+            <div class="bank-row bank-row--account">
+              <dt class="bank-label" data-i18n="give.accountNo"></dt>
+              <dd class="bank-value bank-value--account" id="account-number"
+                  data-cfg="content.donation.accountNumber"></dd>
+            </div>
+            <div class="bank-row" data-cfg-row="content.donation.swift">
+              <dt class="bank-label" data-i18n="give.swift"></dt>
+              <dd class="bank-value" data-cfg="content.donation.swift"></dd>
+            </div>
+          </dl>
+          <p class="give-card__hint" data-i18n="give.bankHint"></p>
+          <button class="btn btn--ghost btn--block copy-btn" type="button"
+                  id="copy-account" data-copy-target="account-number"
+                  data-i18n="give.copy"></button>
+        </div>
+      </div>
+
+      <!-- The last thing read before the donate button: who is holding the
+           money. The same block sits on donate.html, written once in
+           content.trust so the two can never drift apart. -->
+      <div class="trust">
+        <h2 class="trust__title" data-cfg="content.trust.title"></h2>
+        <p class="trust__intro" data-cfg="content.trust.intro"></p>
+        <ul class="trust__points" data-cfg-points="content.trust.points"></ul>
+        <p class="trust__closing" data-cfg="content.trust.closing"></p>
+        <p class="give__more">
+          <a class="btn btn--primary" href="donate.html" data-i18n="nav.donate"></a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cards4">
+    <div class="shell">
+      <div class="section-head">
+        <h2 class="section-head__title" data-i18n="section.lendHand"></h2>
+      </div>
+      <div class="cards4__grid">
+        <a class="card-link" href="contact.html" data-cfg-href="content.cards.0.href"
+           data-modal-card="0">
+          <div class="ph ph--image card-link__icon" data-cfg-img="content.cards.0.icon"
+               data-ph-size="64x64"></div>
+          <h3 class="card-link__title" data-cfg="content.cards.0.title"></h3>
+          <p class="card-link__body" data-cfg="content.cards.0.body"></p>
+        </a>
+        <a class="card-link" href="contact.html" data-cfg-href="content.cards.1.href"
+           data-modal-card="1">
+          <div class="ph ph--image card-link__icon" data-cfg-img="content.cards.1.icon"
+               data-ph-size="64x64"></div>
+          <h3 class="card-link__title" data-cfg="content.cards.1.title"></h3>
+          <p class="card-link__body" data-cfg="content.cards.1.body"></p>
+        </a>
+        <a class="card-link" href="donate.html" data-cfg-href="content.cards.2.href">
+          <div class="ph ph--image card-link__icon" data-cfg-img="content.cards.2.icon"
+               data-ph-size="64x64"></div>
+          <h3 class="card-link__title" data-cfg="content.cards.2.title"></h3>
+          <p class="card-link__body" data-cfg="content.cards.2.body"></p>
+        </a>
+      </div>
+
+      <!-- Sponsorship and gifts of things are arranged by message. Their two
+           cards open a short note (see site.js) and then lead to the contact
+           page, which holds the address, both WhatsApp numbers and the
+           visiting hours, so there is one place to write to. -->
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="shell split">
+      <div class="split__media">
+        <div class="ph ph--image" data-cfg-img="content.about.image"
+             data-cfg-alt="content.about.imageAlt" data-ph-size="1000x750"></div>
+      </div>
+      <div class="split__content">
+        <h2 class="section-head__title" data-i18n="about.title"></h2>
+        <p class="split__body" data-cfg="content.about.body"></p>
+        <p class="split__lead" data-cfg="content.about.careTitle"></p>
+        <ul class="care-list" data-cfg-points="content.about.care"></ul>
+        <p class="split__body" data-cfg="content.about.closing"></p>
+        <p class="split__body" data-cfg="content.about.closing2"></p>
+        <p class="split__more">
+          <a class="btn btn--ghost" href="story.html"
+             data-cfg-href="content.about.storyHref" data-i18n="about.story"></a>
+        </p>
+        <dl class="facts">
+          <div class="fact">
+            <dt class="fact__label" data-i18n="about.founded"></dt>
+            <dd class="fact__value" data-cfg="content.about.founded"></dd>
+          </div>
+          <div class="fact">
+            <dt class="fact__label" data-i18n="about.serves"></dt>
+            <dd class="fact__value" data-cfg="content.about.residents"></dd>
+          </div>
+          <div class="fact">
+            <dt class="fact__label" data-i18n="about.registered"></dt>
+            <dd class="fact__value" data-cfg="content.about.registration"></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/give.js"></script>
+</body>
+</html>

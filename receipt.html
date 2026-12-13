@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send your receipt &middot; Rumah Kanak-Kanak Triniti</title>
+<meta name="description" content="Already donated to Rumah Kanak-Kanak Triniti? Here is the e-mail address to send your receipt to.">
+<meta name="theme-color" content="#fffaf4">
+<link rel="icon" href="favicon-32.png?v=5" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-16.png?v=5" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=5">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="receipt">
+<a class="skip-link" href="#main" data-i18n="a11y.skip"></a>
+
+<div id="site-header"></div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="shell">
+      <h1 class="page-hero__title" data-i18n="receiptPage.title"></h1>
+      <p class="page-hero__lead" data-cfg="content.receipt.subtitle"></p>
+    </div>
+  </section>
+
+  <!-- One question, two answers. This website has no way to receive a file, so
+       the page does not pretend to: it asks whether there is a receipt at all
+       and, if there is, shows the home's e-mail address. Nothing is uploaded
+       and nothing is stored; the answer is only a branch in the page. -->
+  <section class="section">
+    <div class="shell receipt-shell">
+
+      <div class="receipt-card">
+        <h2 class="receipt-card__question" id="receipt-question"
+            data-i18n="receipt.ask"></h2>
+        <p class="receipt-card__note" data-cfg="content.receipt.note"></p>
+
+        <div class="choice-row" id="receipt-choice" role="group"
+             aria-labelledby="receipt-question">
+          <button class="btn btn--primary choice" type="button"
+                  data-answer="yes" aria-pressed="false" data-i18n="receipt.yes"></button>
+          <button class="btn btn--ghost choice" type="button"
+                  data-answer="no" aria-pressed="false" data-i18n="receipt.no"></button>
+        </div>
+
+        <div class="receipt-answer" id="receipt-answer-yes" hidden>
+          <h3 class="receipt-answer__title" data-i18n="receipt.howTitle"></h3>
+          <p class="receipt-answer__mail">
+            <a class="receipt-answer__address" href="#" data-cfg-email></a>
+          </p>
+          <p class="receipt-answer__body" data-i18n="receipt.yesBody"></p>
+          <button class="btn btn--ghost receipt-answer__back" type="button"
+                  data-answer="reset" data-i18n="receipt.back"></button>
+        </div>
+
+        <div class="receipt-answer" id="receipt-answer-no" hidden>
+          <h3 class="receipt-answer__title" data-i18n="receipt.noTitle"></h3>
+          <p class="receipt-answer__body" data-i18n="receipt.noBody"></p>
+          <p class="receipt-answer__links">
+            <a class="btn btn--primary" href="donate.html" data-i18n="nav.donate"></a>
+            <a class="btn btn--ghost" href="contact.html" data-i18n="nav.contact"></a>
+          </p>
+          <button class="btn btn--ghost receipt-answer__back" type="button"
+                  data-answer="reset" data-i18n="receipt.back"></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell contact-strip">
+      <div class="contact-strip__lead">
+        <p class="contact-strip__text" data-i18n="contactPage.questions"></p>
+        <p class="contact-strip__call" data-cfg-tel-row>
+          <span data-i18n="contactPage.callPrompt"></span>
+          <a class="contact-strip__phone" href="contact.html" data-cfg-tel="1"></a>
+        </p>
+      </div>
+      <a class="btn btn--primary" href="contact.html" data-i18n="nav.contact"></a>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/receipt.js"></script>
+</body>
+</html>

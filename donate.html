@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donate &middot; Rumah Kanak-Kanak Triniti</title>
+<meta name="description" content="Two ways to give to Rumah Kanak-Kanak Triniti: scan the e-wallet QR, or transfer to the home's bank account. No form to fill in.">
+<meta name="theme-color" content="#fffaf4">
+<link rel="icon" href="favicon-32.png?v=5" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-16.png?v=5" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=5">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="donate">
+<a class="skip-link" href="#main" data-i18n="a11y.skip"></a>
+
+<div id="site-header"></div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="shell">
+      <h1 class="page-hero__title" data-i18n="donatePage.title"></h1>
+      <p class="page-hero__lead" data-cfg="content.donation.pageSubtitle"></p>
+    </div>
+  </section>
+
+  <!-- Two ways to give, side by side on a wide screen, stacked on a phone.
+       This page carries the QR and the account number and nothing else: no
+       amount to choose, no details to type, no step to complete. -->
+  <section class="section give-page">
+    <div class="shell give__grid">
+      <div class="give-card">
+        <h2 class="give-card__title" data-i18n="give.qrTitle"></h2>
+        <div class="give-card__qr">
+          <div class="ph ph--image qr-slot" data-cfg-img="content.donation.qrImage"
+               data-ph-size="900x900"></div>
+        </div>
+        <p class="give-card__note" data-cfg="content.donation.qrCaption"></p>
+        <p class="give-card__name" data-cfg="content.donation.ewalletName"></p>
+      </div>
+
+      <div class="give-card">
+        <h2 class="give-card__title" data-i18n="give.bankTitle"></h2>
+        <dl class="bank-table">
+          <div class="bank-row">
+            <dt class="bank-label" data-i18n="give.bank"></dt>
+            <dd class="bank-value" data-cfg="content.donation.bankName"></dd>
+          </div>
+          <div class="bank-row">
+            <dt class="bank-label" data-i18n="give.accountName"></dt>
+            <dd class="bank-value" data-cfg="content.donation.accountName"></dd>
+          </div>
+          <div class="bank-row bank-row--account">
+            <dt class="bank-label" data-i18n="give.accountNo"></dt>
+            <dd class="bank-value bank-value--account" id="account-number"
+                data-cfg="content.donation.accountNumber"></dd>
+          </div>
+          <div class="bank-row" data-cfg-row="content.donation.swift">
+            <dt class="bank-label" data-i18n="give.swift"></dt>
+            <dd class="bank-value" data-cfg="content.donation.swift"></dd>
+          </div>
+        </dl>
+        <p class="give-card__hint" data-i18n="give.bankHint"></p>
+        <button class="btn btn--ghost btn--block copy-btn" type="button"
+                id="copy-account" data-copy-target="account-number"
+                data-i18n="give.copy"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- The same trust block as the home page, from the same config key, so a
+       donor who lands here first reads it too. -->
+  <section class="section">
+    <div class="shell">
+      <div class="trust">
+        <h2 class="trust__title" data-cfg="content.trust.title"></h2>
+        <p class="trust__intro" data-cfg="content.trust.intro"></p>
+        <ul class="trust__points" data-cfg-points="content.trust.points"></ul>
+        <p class="trust__closing" data-cfg="content.trust.closing"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell contact-strip">
+      <div class="contact-strip__lead">
+        <p class="contact-strip__text" data-i18n="contactPage.questions"></p>
+        <p class="contact-strip__call" data-cfg-tel-row>
+          <span data-i18n="contactPage.callPrompt"></span>
+          <a class="contact-strip__phone" href="contact.html" data-cfg-tel="1"></a>
+        </p>
+      </div>
+      <a class="btn btn--primary" href="contact.html" data-i18n="nav.contact"></a>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/give.js"></script>
+</body>
+</html>
