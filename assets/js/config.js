@@ -180,9 +180,9 @@ window.TRINITI_CONFIG = {
         ms: "Imbas dengan mana-mana aplikasi e-dompet"
       },
       ewalletName: "",
-      bankName: "",
-      accountName: "",
-      accountNumber: "",
+      bankName: "Hong Leong Bank",
+      accountName: "Rumah Kanak-Kanak Triniti",
+      accountNumber: "29200008078",
       swift: "",
       donateHref: "donate.html"
     },
