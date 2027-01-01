@@ -275,7 +275,7 @@ Keep this beside the computer.
 | Change a sentence on one of the three cards, or where it leads, or whether it shows the note | `content.cards` in `assets/js/config.js` | whoever looks after the code |
 | Change the story, or a picture | `content.about`, `content.story` and `content.hero` in `assets/js/config.js`, and the files in `assets/img/` | whoever looks after the code |
 | Change the trust block — the five registrations, or the thank-you under them | `content.trust` in `assets/js/config.js` — written once, shown on two pages | whoever looks after the code |
-| Change the little mark beside the home's name | replace `assets/img/logo.png`; the name is separate, so no wording needs re-cutting | whoever looks after the code |
+| Change the logo | replace `assets/img/logo.png` with the complete transparent lockup; update the tab and home-screen icons beside it so the whole identity stays in step | whoever looks after the code |
 | Change the four pictures at the top of the home page | `content.hero.images` in `assets/js/config.js` — one line per picture, each with a short description for people who cannot see it | whoever looks after the code |
 | Change the map, or the Open map link | `content.contactPage.mapEmbed` and `org.mapsUrl` | whoever looks after the code |
 | Change the receipt page wording | `content.receipt` in `assets/js/config.js` | whoever looks after the code |

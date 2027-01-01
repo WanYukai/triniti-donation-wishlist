@@ -100,8 +100,8 @@
   --shadow-lg: 0 20px 46px rgba(36, 24, 15, 0.13);
 
   --shell: 1160px;
-  --header-h: 72px;
-  --anchor-offset: 96px;
+  --header-h: 115px;
+  --anchor-offset: 135px;
 }
 
 /* ---------- 2 base ---------- */
@@ -416,36 +416,13 @@ button {
   color: var(--orange-700);
 }
 
-.brand__text {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-}
-
-/* The home's own knot, cut from the logo it already uses. It sits on the paper
- * header as line art, so it carries no background of its own. */
+/* The home's illustrated lockup, including the curved lettering. It is one
+ * self-contained mark: there is no second, typeset name beside it. */
 .brand__mark {
   flex: none;
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
-}
-
-.brand__name {
-  font-size: var(--fs-sm);
-  font-weight: 800;
-  letter-spacing: -0.01em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.brand__tagline {
-  color: var(--text-soft);
-  font-size: var(--fs-xs);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  display: block;
+  width: 104px;
+  height: auto;
 }
 
 .site-nav {
@@ -1441,13 +1418,12 @@ body.has-modal {
 
 /* ---------- 19 responsive ---------- */
 
-/* The bar holds one line only while the four groups fit inside the shell.
- * That stops at about 1190px; below here the nav takes its own row, so the
- * giving button is never left alone under the brand. */
-@media (max-width: 1200px) {
+/* With the logo self-contained the four groups fit from about 940px up. Below
+ * that the nav takes its own row, so the giving button is never left alone. */
+@media (max-width: 940px) {
   :root {
-    /* the bar wraps to two rows here and measures ~130px */
-    --anchor-offset: 140px;
+    /* two rows: the lockup and controls above the navigation (~175px) */
+    --anchor-offset: 195px;
   }
 
   .site-nav {
@@ -1496,11 +1472,6 @@ body.has-modal {
 }
 
 @media (max-width: 767px) {
-  :root {
-    /* bar still two rows here (~131px), a little breathing room for anchors */
-    --anchor-offset: 144px;
-  }
-
   .give__grid,
   .cards4__grid {
     grid-template-columns: minmax(0, 1fr);
@@ -1532,33 +1503,24 @@ body.has-modal {
 
 @media (max-width: 640px) {
   :root {
-    /* bar grows to three rows here and measures ~160-165px */
-    --anchor-offset: 176px;
+    /* logo and language share the top row; giving and navigation sit below */
+    --anchor-offset: 227px;
   }
 
   .site-header__inner {
     gap: var(--s-1) var(--s-2);
   }
 
-  .brand {
-    flex: 1 1 100%;
-  }
-
-  .brand__tagline {
-    display: none;
+  .brand__mark {
+    width: 92px;
   }
 
   .site-nav {
     order: 4;
   }
 
-  .lang {
-    margin-left: 0;
-  }
-
-  /* On a phone the giving button sits on its own line: the two language names
-   * already fill the one above it, so the button takes the full width rather
-   * than floating in the right-hand corner. */
+  /* On a phone the giving button takes a full row beneath the logo and the
+   * language switch, rather than floating in the right-hand corner. */
   .site-header__donate {
     order: 3;
     flex: 1 1 100%;
@@ -1608,6 +1570,17 @@ body.has-modal {
   .site-nav__link {
     padding: 0.4rem 0.5rem;
     font-size: var(--fs-xs);
+  }
+}
+
+@media (max-width: 330px) {
+  :root {
+    /* the narrowest screens need the smaller mark to keep it beside the switch */
+    --anchor-offset: 235px;
+  }
+
+  .brand__mark {
+    width: 80px;
   }
 }
 

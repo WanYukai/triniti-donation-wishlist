@@ -108,7 +108,7 @@ The strip turns over once a second, with a short cross-fade between pictures, an
 
 The four photographs, the About picture and the two pictures on the story page are files under `assets/img/`, and the three card icons are small SVGs drawn for this site in the same burnt orange the buttons use. To change a picture, replace the file or point the `src` at another path — there is no build step and no resizing step.
 
-The header mark is `assets/img/logo.png`: the home's own trinity knot, lifted from a photograph of the printed logo and cleaned up to sit on a transparent background. It has no words in it — the name beside it is `site.name`, in the visitor's language — so the same file works in English and in Malay.
+The header shows `assets/img/logo.png`: the home's supplied illustrated trinity knot with its curved **RUMAH KANAK-KANAK TRINITI** lettering, lifted off its white background onto transparency. The lockup is self-contained; the header no longer typesets a second name or tagline beside it. The browser-tab and home-screen icons use the knot alone from the same drawing, placed on a paper tile so it stays legible at small sizes.
 
 ### The map
 
@@ -191,10 +191,10 @@ Notes:
 ├── receipt.html                 one question, and the e-mail address to send a receipt to
 ├── contact.html                 address, contact person, both WhatsApp numbers, email, hours, live map
 ├── .nojekyll                    tells GitHub Pages to serve files as they are
-├── favicon-16.png               the little icon in the browser tab: the home's trinity knot,
-├── favicon-32.png                 lifted out of the printed profile sheet and set on the
-├── favicon-48.png                 home's own paper, so the same mark appears everywhere
-├── apple-touch-icon.png         the same mark when the site is saved to a phone's home screen
+├── favicon-16.png               the little knot icon in the browser tab, cut from the supplied
+├── favicon-32.png                 illustrated logo and set on the home's paper colour
+├── favicon-48.png                 for sizes where the curved lettering would be too small
+├── apple-touch-icon.png         the same knot on a paper tile when saved to a phone's home screen
 ├── README.md                    this file
 ├── assets/
 │   ├── css/
@@ -204,8 +204,8 @@ Notes:
 │   │   ├── about.jpg            the picture beside the About block
 │   │   ├── story-began.jpg      the picture beside "How it all began"
 │   │   ├── story-life.jpg       the picture beside "Life at the home"
-│   │   ├── logo.png             the trinity knot in the header at 512px, cut clean out of the
-│   │   │                        printed profile sheet with the ring of words removed
+│   │   ├── logo.png             the complete illustrated lockup in the header, curved lettering
+│   │   │                        included, 1128×980 transparent PNG
 │   │   └── icon-*.svg           the three card icons, drawn for this site
 │   └── js/
 │       ├── config.js            the file you edit: NGO facts, images, editable text

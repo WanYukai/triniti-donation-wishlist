@@ -795,11 +795,7 @@
     return '<header class="site-header">' +
       '<div class="site-header__inner shell">' +
         '<a class="brand" href="index.html">' +
-          '<img class="brand__mark" src="assets/img/logo.png" alt="" width="40" height="40">' +
-          '<span class="brand__text">' +
-            '<span class="brand__name" data-i18n="site.name"></span>' +
-            '<span class="brand__tagline" data-i18n="site.tagline"></span>' +
-          '</span>' +
+          '<img class="brand__mark" src="assets/img/logo.png?v=2" alt="Rumah Kanak-Kanak Triniti" width="1128" height="980">' +
         '</a>' +
         '<nav class="site-nav" data-i18n-aria="nav.label">' +
           '<ul class="site-nav__list">' + navList(page) + '</ul>' +
